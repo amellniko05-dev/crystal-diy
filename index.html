@@ -1,0 +1,25 @@
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-go 水晶 DIY</title>
+</head>
+<body>
+  <h1>E-go 水晶 DIY 命定手串</h1>
+  <p>輸入生日，幫你推薦適合的水晶能量搭配。</p>
+
+  <label>請輸入生日：</label>
+  <input type="date" id="birthday" />
+
+  <button onclick="showResult()">開始測算</button>
+
+  <h2 id="result"></h2>
+
+  <script>
+    function showResult() {
+      const birthday = document.getElementById("birthday").value;
+
+      if (!birthday) {
+        document.getElementById("result").innerText = "請先選擇生日喔";
+        return;
+      }
+
+      document.getElementById("result").innerText =
+        "你的命定水晶：粉晶、草莓晶、白水晶、黃水晶";
